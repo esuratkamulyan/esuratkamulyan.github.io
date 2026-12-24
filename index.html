@@ -1,213 +1,57 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1d35">
-  <title>E-SURAT Desa Kamulyan</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      font-family: "Segoe UI", Arial, sans-serif;
-      color: #fff;
-      background:
-        radial-gradient(ellipse at top right,
-          #31547b, transparent 55%),
-        linear-gradient(145deg, #142e4d, #081526);
-    }
-
-    header {
-      padding: 20px;
-      text-align: center;
-      border-bottom: 1px solid #ffffff20;
-    }
-
-    header small {
-      color: #e5c47d;
-      letter-spacing: 2px;
-    }
-
-    header h2 {
-      margin: 5px 0 0;
-      font-size: 22px;
-    }
-
-    main {
-      flex: 1;
-      display: grid;
-      place-items: center;
-      padding: 24px 16px;
-    }
-
-    .welcome {
-      width: 100%;
-      max-width: 560px;
-      text-align: center;
-      padding: 38px 24px;
-      border: 1px solid #ffffff25;
-      border-radius: 26px;
-      background: #ffffff08;
-      box-shadow: 0 20px 50px #0003;
-      animation: appear .7s ease-out;
-    }
-
-    .logo {
-      width: 76px;
-      height: 76px;
-      margin: 0 auto 20px;
-      display: grid;
-      place-items: center;
-      border: 2px solid #e5c47d;
-      border-radius: 22px;
-      color: #e5c47d;
-    }
-
-    .logo svg {
-      width: 44px;
-      height: 44px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 1.5;
-      stroke-linejoin: round;
-    }
-
-    .greeting {
-      color: #e5c47d;
-      font-size: 16px;
-      letter-spacing: 2px;
-    }
-
-    h1 {
-      font-size: clamp(48px, 12vw, 78px);
-      margin: 10px 0;
-      letter-spacing: -2px;
-    }
-
-    .line {
-      width: 64px;
-      height: 3px;
-      margin: 22px auto;
-      background: #e5c47d;
-      border-radius: 10px;
-    }
-
-    .description {
-      font-size: 18px;
-      line-height: 1.5;
-      margin: 0;
-    }
-
-    .location {
-      font-size: 14px;
-      color: #c7d5e6;
-      line-height: 1.6;
-    }
-
-    .enter {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      width: 100%;
-      max-width: 340px;
-      padding: 17px 20px;
-      margin-top: 16px;
-      background: #e5c47d;
-      color: #10243e;
-      border-radius: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: transform .2s, box-shadow .2s;
-    }
-
-    .enter:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 20px #0004;
-    }
-
-    .enter:focus-visible {
-      outline: 3px solid white;
-      outline-offset: 4px;
-    }
-
-    footer {
-      padding: 16px;
-      text-align: center;
-      color: #c7d5e6;
-      font-size: 12px;
-    }
-
-    @keyframes appear {
-      from {
-        opacity: 0;
-        transform: translateY(14px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      * {
-        animation: none !important;
-        transition: none !important;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1d35">
+<title>E-SURAT | Pemerintah Desa Kamulyan</title>
+<style>
+*{box-sizing:border-box} :root{--gold:#e9c47b;--light:#f8f4e9;--muted:#c3d2e4;--navy:#0b1d35} 
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;font-family:'Segoe UI',Arial,sans-serif;color:var(--light);background:#0b1d35;isolation:isolate;overflow-x:hidden}
+.backdrop,.batik,.glow{position:fixed;inset:0;pointer-events:none;z-index:-1}
+.backdrop{background:radial-gradient(ellipse at 80% 10%,#315b83 0%,transparent 52%),linear-gradient(145deg,#173b5b,#081526 75%)}
+.batik{opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg transform='rotate(-35 60 60)' fill='none' stroke='%23e9c47b' stroke-width='1.8'%3E%3Cpath d='M-30 0 Q0 30 30 0 T90 0 T150 0 M-30 12 Q0 42 30 12 T90 12 T150 12 M-30 24 Q0 54 30 24 T90 24 T150 24 M-30 60 Q0 90 30 60 T90 60 T150 60 M-30 72 Q0 102 30 72 T90 72 T150 72 M-30 84 Q0 114 30 84 T90 84 T150 84'/%3E%3Cpath d='M0 36 l15 12 -15 12 -15 -12z M60 36 l15 12 -15 12 -15 -12z M120 36 l15 12 -15 12 -15 -12z M30 96 l15 12 -15 12 -15 -12z M90 96 l15 12 -15 12 -15 -12z'/%3E%3C/g%3E%3C/svg%3E");mask-image:linear-gradient(135deg,#000,transparent 85%)}
+.glow{inset:auto;width:36vw;height:36vw;right:-10vw;bottom:-15vw;border-radius:50%;background:#cda65c;filter:blur(100px);opacity:.13;animation:glow 8s ease-in-out infinite alternate}
+header{display:flex;align-items:center;gap:9px;padding:10px clamp(16px,4vw,56px);border-bottom:1px solid #ffffff1c;background:#0a1b30aa}
+.brand{width:34px;height:34px;border:1px solid #e9c47b88;border-radius:10px;display:grid;place-items:center;color:var(--gold);background:#ffffff0c;flex-shrink:0}
+.brand svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+header small{display:block;color:var(--gold);letter-spacing:1.2px;font-size:8px;font-weight:700}header strong{font-size:15px;letter-spacing:.8px}
+main{flex:1;display:grid;place-items:center;padding:38px 18px}
+.panel{width:min(100%,650px);position:relative;text-align:center;padding:clamp(28px,6vw,56px) clamp(20px,5vw,48px);border-radius:32px;border:1px solid #e9c47b55;background:linear-gradient(145deg,#ffffff17,#ffffff06);box-shadow:0 25px 65px #0005,inset 0 1px 0 #ffffff33;backdrop-filter:blur(12px);animation:appear .7s ease-out both;overflow:hidden}
+.panel:before{content:'';position:absolute;top:0;left:15%;width:70%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.art{height:150px;display:grid;place-items:center;perspective:700px;position:relative;margin-bottom:16px}
+.art:after{content:'';position:absolute;bottom:5px;width:115px;height:15px;background:#0006;border-radius:50%;filter:blur(9px);animation:shadow 4s ease-in-out infinite}
+.envelope{position:relative;width:136px;height:92px;border-radius:12px;background:linear-gradient(145deg,#ffe7ad,#c99542);box-shadow:0 8px 0 #a67938,0 14px 24px #0005,inset 0 2px 3px #fff8;transform-style:preserve-3d;animation:float 4s ease-in-out infinite;z-index:1}
+.envelope:before{content:'';position:absolute;inset:0;border-radius:12px;background:linear-gradient(155deg,#f9dfa1,#e6b766);clip-path:polygon(0 0,100% 0,50% 59%);filter:drop-shadow(0 2px 2px #8b5a23)}
+.envelope:after{content:'';position:absolute;inset:0;border-radius:12px;background:linear-gradient(20deg,#d4a14d,#ffe4a4);clip-path:polygon(0 100%,50% 48%,100% 100%)}
+.seal{position:absolute;z-index:2;left:50%;top:49%;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:linear-gradient(145deg,#173d62,#081b30);border:2px solid #f7d68d;box-shadow:0 2px 4px #0005}
+.kicker{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:700;margin:0 0 8px}
+h1{font-size:clamp(48px,10vw,80px);letter-spacing:-3px;line-height:1.08;margin:0;color:#fff;text-shadow:0 4px 18px #0004}
+.line{width:65px;height:3px;border-radius:5px;background:var(--gold);margin:19px auto}
+.desc{font-size:clamp(17px,3vw,21px);line-height:1.5;margin:0;font-weight:600}.loc{font-size:14px;line-height:1.6;color:var(--muted);margin:12px 0 25px}
+.enter{display:inline-flex;align-items:center;justify-content:center;gap:12px;width:min(100%,350px);padding:17px 20px;border-radius:16px;text-decoration:none;color:#10243e;font-weight:700;background:linear-gradient(135deg,#ffe4a5,#dfb464);box-shadow:0 5px 0 #a77d39,0 12px 22px #0003;transition:transform .2s,box-shadow .2s}
+.enter:hover{transform:translateY(-3px);box-shadow:0 7px 0 #a77d39,0 15px 24px #0004}.enter:active{transform:translateY(2px)}.enter:focus-visible{outline:3px solid white;outline-offset:5px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 14px;border-top:1px solid #ffffff16}
+.enter{position:relative;overflow:hidden;isolation:isolate}
+.enter::after{content:"";position:absolute;top:-45%;left:-65%;width:38%;height:190%;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.72),transparent);transform:skewX(-22deg);animation:portal-shine 3.2s ease-in-out infinite}
+@keyframes portal-shine{0%,18%{left:-65%}55%,100%{left:140%}}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0) rotateX(8deg) rotateY(-12deg) rotateZ(-5deg)}50%{transform:translateY(-12px) rotateX(2deg) rotateY(10deg) rotateZ(3deg)}}
+@keyframes shadow{50%{transform:scale(.8);opacity:.65}}
+@keyframes glow{to{opacity:.23;transform:translate(-20px,-15px)}}
+@media(max-width:420px){header{padding:8px 14px}main{padding:22px 14px}.panel{border-radius:24px}.art{height:125px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
 </head>
-
 <body>
-  <header>
-    <small>PEMERINTAH DESA</small>
-    <h2>KAMULYAN</h2>
-  </header>
-
-  <main>
-    <section class="welcome">
-      <div class="logo">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M2 8L12 2l10 6H2z"/>
-          <path d="M5 10v9m5-9v9m4-9v9m5-9v9"/>
-          <path d="M3 20h18M2 23h20"/>
-        </svg>
-      </div>
-
-      <div class="greeting">SELAMAT DATANG</div>
-      <h1>E-SURAT</h1>
-
-      <div class="line"></div>
-
-      <p class="description">
-        Portal Pelayanan Administrasi Surat
-        Desa Kamulyan
-      </p>
-
-      <p class="location">
-        Kecamatan Manonjaya<br>
-        Kabupaten Tasikmalaya
-      </p>
-
-      <a class="enter" target="_top"
-         href="https://script.google.com/macros/s/AKfycbxpb9a1xdRDOaqsyAwrl-yIIwEZuv3IvBTmZPKYTfEIXt9AwVN34EHuy8uWQNqsyykM/exec">
-        Masuk ke Portal E-SURAT
-        <span aria-hidden="true">→</span>
-      </a>
-    </section>
-  </main>
-
-  <footer>
-    E-SURAT · Pemerintah Desa Kamulyan
-  </footer>
-</body>
-</html>
+<div class="backdrop" aria-hidden="true"></div><div class="batik" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
+<header><div class="brand" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 8L12 2l10 6H2zM5 10v9m5-9v9m4-9v9m5-9v9M3 20h18M2 23h20"/></svg></div><div><small>PEMERINTAH DESA</small><strong>KAMULYAN</strong></div></header>
+<main><section class="panel" aria-labelledby="judul">
+<div class="art" aria-hidden="true"><div class="envelope"><span class="seal"></span></div></div>
+<p class="kicker">SELAMAT DATANG</p><h1 id="judul">E-SURAT</h1><div class="line" aria-hidden="true"></div>
+<p class="desc">Portal Pelayanan Administrasi Surat<br>Desa Kamulyan</p>
+<p class="loc">Kecamatan Manonjaya<br>Kabupaten Tasikmalaya</p>
+<a class="enter" href="https://script.google.com/macros/s/AKfycbxpb9a1xdRDOaqsyAwrl-yIIwEZuv3IvBTmZPKYTfEIXt9AwVN34EHuy8uWQNqsyykM/exec">Masuk ke Portal E-SURAT <span aria-hidden="true">→</span></a>
+</section></main>
+<footer>E-SURAT · Pemerintah Desa Kamulyan</footer>
+</body></html>
