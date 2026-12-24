@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>E-SURAT Desa Kamulyan</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #0b1d35;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 20px;
+      border-bottom: 1px solid #354760;
+      background: #102641;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      display: grid;
+      place-items: center;
+      border: 2px solid #e5c47d;
+      border-radius: 16px;
+      color: #e5c47d;
+      font-size: 28px;
+    }
+
+    .brand small {
+      color: #e5c47d;
+      letter-spacing: 2px;
+    }
+
+    .brand h2 {
+      margin: 4px 0 0;
+      font-size: 22px;
+    }
+
+    main {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      background:
+        radial-gradient(circle at top right,
+        #29496d, transparent 55%),
+        linear-gradient(145deg, #102641, #081629);
+    }
+
+    .portal {
+      width: 100%;
+      max-width: 720px;
+      text-align: center;
+      padding: 38px 24px;
+      border: 1px solid #43546c;
+      border-radius: 28px;
+      background: rgba(255,255,255,.045);
+      box-shadow: 0 18px 55px #0003;
+      animation: muncul .7s ease-out;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 16px;
+      border: 1px solid #b99b60;
+      border-radius: 30px;
+      color: #e5c47d;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 9vw, 76px);
+      margin: 20px 0 8px;
+      letter-spacing: -2px;
+    }
+
+    .description {
+      font-size: 18px;
+      color: #e4ebf4;
+      line-height: 1.5;
+    }
+
+    .location {
+      color: #c6d2e1;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .gold-line {
+      width: 70px;
+      height: 3px;
+      background: #e5c47d;
+      margin: 24px auto;
+      border-radius: 5px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .button {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 22px 12px;
+      border-radius: 18px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .button:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 22px #0004;
+    }
+
+    .button:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 4px;
+    }
+
+    .primary {
+      background: #e5c47d;
+      color: #10243e;
+    }
+
+    .secondary {
+      background: #203a57;
+      color: white;
+      border: 1px solid #506581;
+    }
+
+    .button svg {
+      width: 32px;
+      height: 32px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .note {
+      color: #c6d2e1;
+      font-size: 13px;
+      line-height: 1.5;
+      margin-top: 20px;
+    }
+
+    footer {
+      padding: 18px;
+      text-align: center;
+      font-size: 12px;
+      color: #c6d2e1;
+      background: #0b1d35;
+    }
+
+    @keyframes muncul {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .menu {
+        grid-template-columns: 1fr;
+      }
+
+      .portal {
+        padding: 26px 16px;
+      }
+
+      .button {
+        flex-direction: row;
+        padding: 17px;
+      }
+
+      .brand h2 {
+        font-size: 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="logo">🏛</div>
+      <div>
+        <small>PEMERINTAH DESA</small>
+        <h2>KAMULYAN</h2>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="portal">
+
+      <div class="tag">LAYANAN DIGITAL DESA</div>
+
+      <h1>E-SURAT</h1>
+
+      <div class="description">
+        Portal Pelayanan Administrasi Surat Desa
+      </div>
+
+      <p class="location">
+        Desa Kamulyan<br>
+        Kecamatan Manonjaya<br>
+        Kabupaten Tasikmalaya
+      </p>
+
+      <div class="gold-line"></div>
+
+      <div class="menu">
+
+        <a class="button primary"
+           href="https://script.google.com/macros/s/AKfycbxpb9a1xdRDOaqsyAwrl-yIIwEZuv3IvBTmZPKYTfEIXt9AwVN34EHuy8uWQNqsyykM/exec">
+
+          <svg viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <path d="M14 2v6h6M12 12v6M9 15h6"/>
+          </svg>
+
+          Pengajuan Surat
+        </a>
+
+        <a class="button secondary"
+           href="https://script.google.com/macros/s/AKfycbxpb9a1xdRDOaqsyAwrl-yIIwEZuv3IvBTmZPKYTfEIXt9AwVN34EHuy8uWQNqsyykM/exec">
+
+          <svg viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7"/>
+            <path d="m15 15 6 6"/>
+          </svg>
+
+          Cek Status Surat
+        </a>
+
+      </div>
+
+      <p class="note">
+        Pilih layanan untuk membuka aplikasi E-SURAT,
+        kemudian pilih menu yang sesuai.
+      </p>
+
+    </section>
+  </main>
+
+  <footer>
+    E-SURAT · Pemerintah Desa Kamulyan
+    <br>
+    Pelayanan Administrasi Digital
+  </footer>
+
+</body>
+</html>
